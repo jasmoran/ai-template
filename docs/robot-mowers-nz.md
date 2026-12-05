@@ -19,7 +19,7 @@ Wire: **No** = RTK/GPS, camera or LiDAR virtual boundary; **EPOS add-on** = Husq
 | Worx Landroid M700 / M1000 / L1500 | ~$2,500 (user-checked) / $2,399? / $2,549–2,699 | 700 / 1,000 / 1,500 m² | Partial (offset "cut to edge") | Yes | – |
 | Dreame A1 Pro 2000 | $1,997–3,499 | 2,000 m² | Partial (~5 cm edge mode) | No (LiDAR) | PriceSpy 4★(13) |
 | Eufy E15 | $2,099–3,499 (PB Tech listings disagree) | ~800 m²? | ? | No (vision) | – |
-| Segway Navimow i105A | $2,198 | 500 m² (i-series up to 800) | Partial | No (RTK + vision) | Consumer NZ 94 (best small lawn, 2025) |
+| Segway Navimow i105A | $2,198 | 500 m² (i-series up to 800) | Partial (flush edges only; ~10 cm strip at fences) | No (RTK + vision) | Consumer NZ 94 (best small lawn, 2025) |
 | Segway Navimow i108A | $2,698 | 800 m² | Partial | No (RTK + vision) | – |
 | Segway Navimow i206 / i210 AWD | $2,899 / $3,299 | 600 / 1,000 m² | Partial? | No (network RTK) | – |
 | Segway Navimow H215 / H230 | $4,399 / $4,999 | 1,500 / 3,000 m² | ? | No (LiDAR + camera) | (older H800: Consumer NZ 92) |
@@ -67,7 +67,7 @@ Mapping (wired models): none of the shortlist builds a map. They mow in random l
 
 Raised because of the 4 sections. Cheapest NZ wire-free models:
 - **Ecovacs GOAT O600 RTK ($1,198–1,499).** RTK base station included; no subscription found. Ecovacs lab-tested it through a 0.7 m passage. No edge trimmer.
-- **Segway Navimow i105A (~$2,198).** Consumer NZ 94. Segway NZ says the 2026 range ships with an RTK antenna, so the 4G box (1 year free, then about $55/yr) is optional; not confirmed for the i105A specifically. A Segway NZ page says passages should be at least 100 cm wide and 40 cm high, but it's unclear which models that applies to.
+- **Segway Navimow i105A (~$2,198).** Consumer NZ 94. **Edges (checked 2026-12-05):** can't cut to a fence. Reviews of the i105E (same deck) report a ~10–11 cm uncut strip along fences and walls, up to 20 cm in one review, because the blade is centred and Segway advises a ~15 cm clearance. Its ride-on edge mode only cuts to the edge where the mower can drive over a flush edge (gap under ~1 cm, nothing solid within ~20 cm), so it works for a levelled path but not a fence. Segway NZ says the 2026 range ships with an RTK antenna, so the 4G box (1 year free, then about $55/yr) is optional; not confirmed for the i105A specifically. A Segway NZ page says passages should be at least 100 cm wide and 40 cm high, but it's unclear which models that applies to.
 - Mova ViAX 250 ($1,599): **dropped.** Discontinued in Europe, 250 m² is no headroom, and a user reports it stays ~40 cm off the edges.
 - Mammotion Yuka mini 2 ($2,999) and Ecovacs A2000 LiDAR Pro ($3,499, has an edge trimmer) are dearer options.
 Compared with the Gardena ($1,349), mapping costs between about $0 (O600) and $850 (i105A) more. Wire-free also means no wire to lay through the gaps and across the path. RTK needs a clear view of the sky, so reception under the hedge may be patchy.
