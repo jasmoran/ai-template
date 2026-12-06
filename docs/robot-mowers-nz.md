@@ -10,7 +10,7 @@ Wire: **No** = RTK/GPS, camera or LiDAR virtual boundary; **EPOS add-on** = Husq
 
 | Model | NZ price | Lawn area | Edges | Boundary wire | Ratings |
 |---|---|---|---|---|---|
-| Ecovacs GOAT O600 RTK | $1,198–1,499 | 600 m² | No (no trimmer) | No (RTK) | – |
+| Ecovacs GOAT O600 RTK | $1,198–1,499 | 600 m² | No (up to 20 cm strip at solid edges) | No (RTK) | – |
 | Gardena Sileno Minimo 250 / 500 | $1,349 / $1,648 | 250 / 500 m² | No | Yes | PriceSpy 2.5★(1) / 4★(1) |
 | Gardena City Sileno 250 | $1,648 | 250 m² | No | Yes | PriceSpy 2.5★(3) |
 | Gardena Sileno Life 750 | $2,349 | 750 m² | No | Yes | PriceSpy 4.5★(3) |
@@ -66,7 +66,7 @@ Mapping (wired models): none of the shortlist builds a map. They mow in random l
 ### Mapping (wire-free) options, priced against the wired shortlist
 
 Raised because of the 4 sections. Cheapest NZ wire-free models:
-- **Ecovacs GOAT O600 RTK ($1,198–1,499).** RTK base station included; no subscription found. Ecovacs lab-tested it through a 0.7 m passage. No edge trimmer.
+- **Ecovacs GOAT O600 RTK ($1,198–1,499).** RTK base station included; no subscription found. Ecovacs lab-tested it through a 0.7 m passage. No edge trimmer. **Edges (checked 2026-12-06):** no closer to fences than the i105A, probably worse. Galaxus measured up to 20 cm left uncut at solid edges, and AU and NZ reviewers say you still need a line trimmer.
 - **Segway Navimow i105A (~$2,198).** Consumer NZ 94. **Edges (checked 2026-12-05):** can't cut to a fence. Reviews of the i105E (same deck) report a ~10–11 cm uncut strip along fences and walls, up to 20 cm in one review, because the blade is centred and Segway advises a ~15 cm clearance. Its ride-on edge mode only cuts to the edge where the mower can drive over a flush edge (gap under ~1 cm, nothing solid within ~20 cm), so it works for a levelled path but not a fence. Segway NZ says the 2026 range ships with an RTK antenna, so the 4G box (1 year free, then about $55/yr) is optional; not confirmed for the i105A specifically. A Segway NZ page says passages should be at least 100 cm wide and 40 cm high, but it's unclear which models that applies to.
 - Mova ViAX 250 ($1,599): **dropped.** Discontinued in Europe, 250 m² is no headroom, and a user reports it stays ~40 cm off the edges.
 - Mammotion Yuka mini 2 ($2,999) and Ecovacs A2000 LiDAR Pro ($3,499, has an edge trimmer) are dearer options.
